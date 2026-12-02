@@ -109,7 +109,7 @@ pagetitle: "Matti Boie-Wegener"
     <article class="paper-card" id="card-sun">
       <div class="pc-left">
         <h3 class="pc-title">Don&rsquo;t Fear the Sunlight: Tax Transparency and Multinational Investment in the Global South</h3>
-        <span class="paper-meta">with Marcel Olbert · work in progress · 2026</span>
+        <span class="paper-meta">with Marcel Olbert · under review · 2026</span>
         <p class="pc-teaser">When a developing country joins the Country-by-Country Reporting (CbCR) information-exchange network, its tax authority gains access to multinationals&rsquo; global tax positions for the first time. We ask whether this transparency drives investment away, or whether, by making tax enforcement more predictable, it actually <b>attracts</b> it. Across bilateral, country, and firm-level designs, CbCR-scope firms expand their local presence, host tax revenue rises, and governance improves, especially where pre-reform corruption was high.</p>
         <a class="pc-link" href="mailto:matti.boie-wegener@uni-mannheim.de?subject=Working%20paper%20request%3A%20Don%27t%20Fear%20the%20Sunlight">Request working paper &#8599;</a>
       </div>
