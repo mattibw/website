@@ -190,7 +190,7 @@ pagetitle: "Matti Boie-Wegener"
         <div class="legend" id="leg-se" style="display:none"><span><i class="sw n"></i> CbCR vs. non-CbCR firms, developing hosts, 95% CI (OLS)</span></div>
         <div class="coefs">
           <div class="coef"><div class="v"><span class="scnum" data-to="10" data-dec="0">+10</span>%<sup>***</sup></div><div class="k">Subsidiaries (firm)</div></div>
-          <div class="coef"><div class="v"><span class="scnum" data-to="6.1" data-dec="1">+6.1</span>%<sup>**</sup></div><div class="k">Tax revenue</div></div>
+          <div class="coef"><div class="v"><span class="scnum" data-to="7.7" data-dec="1">+7.7</span>%<sup>**</sup></div><div class="k">Corporate tax revenue</div></div>
           <div class="coef"><div class="v"><span class="scnum" data-to="0.12" data-dec="2">+0.12</span><sup>*</sup></div><div class="k">Corruption control</div></div>
         </div>
       </div>
